@@ -1,0 +1,103 @@
+# **Assignment: .NET Framework Architecture**
+
+## **1. Diagram of .NET Framework Architecture**
+
+The .NET Framework is a software development platform used to build desktop, web and other applications.
+
+## **Application Layer**
+
+**Windows Forms | ASP.NET | Console Apps**
+
+User interface and application functionality
+
+## **BCL – Base Class Library**
+
+**Collections | Files | Input/Output | Networking**
+
+Provides reusable classes and functions
+
+## **CLR – Common Language Runtime**
+
+**Memory Management | Garbage Collection | Security | Exception Handling**
+
+Executes and manages .NET programs
+
+## **Operating System**
+
+Windows and system resources
+
+**Purpose of each layer:**
+
+1. **Application Layer:** Provides the user interface and application features.
+2. **BCL:** Provides ready-made classes, methods and functions.
+3. **CLR:** Manages program execution, memory and security.
+4. **Operating System:** Provides hardware and system resources.
+
+## **2. Comparison of CLR, BCL and Application Layer**
+
+| Feature           | CLR                     | BCL                         | Application Layer         |
+| ----------------- | ----------------------- | --------------------------- | ------------------------- |
+| Full Form         | Common Language Runtime | Base Class Library          | Application Layer         |
+| Main Work         | Executes programs       | Provides reusable libraries | Handles user requirements |
+| Memory Management | Yes                     | No direct responsibility    | Uses CLR services         |
+| Examples          | Garbage Collection      | List, String, File          | Login, Registration       |
+| Purpose           | Program execution       | Code reuse                  | Application development   |
+
+## **3. How .NET Framework Supports Multiple Programming Languages**
+
+The .NET Framework supports multiple programming languages through the Common Language Runtime (CLR). Different languages are converted into Intermediate Language (IL), which the CLR executes. This allows developers to create applications using different programming languages while sharing the same libraries and runtime environment. Two examples of languages supported by .NET Framework are **C# and VB.NET**.
+
+## **4. Example: Zomato App Using .NET Framework Architecture**
+
+If Zomato were developed using .NET Framework, its features could be divided into different layers.
+
+[Reducing Under Delivery and Over Delivery of Ads. in Zomato | by Aayush Gupta | Medium](https://images.openai.com/static-rsc-4/m-CT3sAsjbSyMEzmqjfxVwwRApWtazZBiHwUSkUya_-WDltpJKOwosftbVWa3HbW3idk3CDbQ39urzJ7VPLSFRFirOFm0e6kaqq-O4xNgSGr7n4ztgygI4sskL8D4JoJKVjz9CouVeevABtnMx8egtcpHrRSYHdPMloeVgXgRlk?purpose=inline)
+
+**A. Application Layer (User Input)**
+
+- User enters username and password.
+- User searches for restaurants.
+- User selects food items.
+- User places an order.
+
+**B. BCL (Business Logic Support)**
+
+- Uses collections to manage food items.
+- Uses networking classes for communication.
+- Uses file and data handling libraries.
+- Provides reusable functions for application operations.
+
+**C. CLR (Program Execution)**
+
+- Executes the C# code.
+- Manages memory.
+- Handles errors and exceptions.
+- Performs garbage collection.
+
+**D. Database Layer (Data Storage)**
+
+- Stores customer details.
+- Stores restaurant information.
+- Stores food menu and order details.
+- Stores payment transaction records.
+
+**Example: Zomato Login Process**
+
+1. **Application Layer**
+
+   User enters login details.
+2. **BCL**
+
+   Provides supporting classes for processing and communication.
+3. **CLR**
+
+   Executes the application code and manages its resources.
+4. **Database**
+
+   Checks and retrieves the user's account information.
+
+## **Conclusion**
+
+The .NET Framework architecture makes application development easier and more organized. Each layer has a different responsibility, such as user interaction, reusable libraries and program execution. Together, these layers help developers build reliable applications.
+
+**Assignment completed.**

@@ -1,0 +1,111 @@
+# **Assignment: Client-Server Architecture and HTTP Communication**
+
+## **1. Diagram: How Client and Server Communicate**
+
+The client-server model is a communication system in which a client (browser) sends a request to a server, and the server processes the request and sends back a response.
+
+**CLIENT (WEB BROWSER)**
+
+Chrome, Firefox, Edge
+
+1\. HTTP REQUEST
+
+GET / POST
+
+**INTERNET / HTTP**
+
+Communication between client and server
+
+2\. REQUEST RECEIVED
+
+**WEB SERVER**
+
+Processes the request and accesses the database if required
+
+**DATABASE**
+
+Stores and retrieves information
+
+3\. HTTP RESPONSE
+
+Status code + response data
+
+**CLIENT (WEB BROWSER)**
+
+Displays the received webpage or data
+
+**Terminology:**
+
+- Client: Browser that sends a request.
+- Server: Computer that processes requests.
+- HTTP: Hypertext Transfer Protocol.
+- Request: Message sent from client to server.
+- Response: Message returned from server to client.
+- Database: Stores application data.
+- Status Code: Indicates the result of a request (200, 404, 500).
+
+## **2. Inspect HTTP Request on Flipkart**
+
+Website: [Flipkart](https://www.flipkart.com?utm_source=chatgpt.com)
+
+**Steps to identify the HTTP request:**
+
+1. Open Google Chrome.
+2. Visit [https://www.flipkart.com](https://www.flipkart.com?utm_source=chatgpt.com).
+3. Press `F12` on your keyboard.
+4. Select the **Network** tab.
+5. Refresh the webpage using `Ctrl + R`.
+6. Click on the first request (usually the document request).
+7. Select the **Headers** section.
+8. Find Request Method, Status Code and Content-Type.
+
+**Example of a possible Flipkart homepage request (illustrative only):**
+
+| Field          | Example value     |
+| -------------- | ----------------- |
+| Website        | www\.flipkart.com |
+| Request Method | GET               |
+| Status Code    | 200 OK            |
+| Content-Type   | text/html         |
+
+Note: These are typical example values, not verified live results from your browser. Your actual Network tab may show different values. Record the values you see.
+
+A GET request retrieves information from the server. A 200 status code means the request was successful.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://developer.mozilla.org\&sz=32)
+
+MDN+2
+
+
+
+## **3. Importance of Following Client-Server Standards**
+
+Following client-server standards is important because it allows the client and server to communicate properly. It makes web applications reliable, secure and faster. Applications like Zomato and BookMyShow need correct communication to process orders, payments and ticket bookings. Without proper standards, users may experience errors, failed payments or incorrect information.
+
+## **4. Two Real-World Examples**
+
+**Example 1: Instagram – Login Problem**
+
+- When a user enters a username and password, the browser or app sends a request to the server.
+- If the request is not properly formatted or the server response is incorrect, login may fail.
+- The user cannot access their Instagram account.
+
+[100+ IG Username Ideas Beyond Basics | Skylum Blog](https://images.openai.com/static-rsc-4/n3XPHPmCd0hsYsv2fvbErXsdwZA_DrABAr38jCI3CRMmUkCjOGX9h3mgFI1chSKbnyyhaRFlx5nzpKD9XPBZUheOIVZ4ymIzC3odSb95ufUCM9NcIG2FFVMql5I-uirEKDnalCf0hq2xUnel0lIXrj8fxeJDOD54Nl9XdLqWftw?purpose=inline)
+
+**Example 2: Paytm – Payment Failure**
+
+- When a user makes a payment, the app sends payment details to the server.
+- If the server does not respond correctly or the response is lost, the payment status may not update properly.
+- The user may see a pending payment or an incorrect transaction status.
+
+['UPI cannot remain free forever... it isn't free even now': RBI Guv on charging users for UPI - BusinessToday](https://images.openai.com/static-rsc-4/6jgiDxyqVeRjLsxSe2takYB1FUHBaJZN70YsIy8BJO0yCrDmqxRmZfN6m-Es0s4xml0Adu1iBoU9LsqsrEftvjHYQFCNkEFbkDv3tGyXR023MgottyBgr1qo7Ets7qvuXyz0JuSGBiMuvybOW6h-TwB2f-_pGCY9q5ZIHBEpacw?purpose=inline)
+
+## **Conclusion**
+
+Client-server communication is an important part of web development. Following HTTP standards helps applications work correctly and provides a better user experience.
+
+## **Reference**
+
+- [MDN – HTTP Request Methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods?utm_source=chatgpt.com)
+- [MDN – HTTP Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status?utm_source=chatgpt.com)
+- [MDN – Content-Type Header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Type?utm_source=chatgpt.com)
