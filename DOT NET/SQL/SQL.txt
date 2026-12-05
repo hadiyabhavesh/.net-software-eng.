@@ -1,0 +1,55 @@
+SQL TASK 1
+
+1. Write an SQL query to display the names and prices of all food items from a table FoodMenu where the price is greater than 200, similar to how Zomato shows premium dishes.
+
+create database restp_foodmanu;
+use restp_foodmanu;
+create table foodmanu (food_id int identity primary key,food_name varchar(30),price decimal(10,2));
+insert into foodmanu values('pizza',2500),('pasta',230),('sandwich',150),('hotdog',110),('burger',150);
+select*from foodmanu;
+select*from foodmanu where price>200;
+
+SQL TASK 2
+
+2. Insert 3 new entries into a table called Playlist with columns (SongName, Artist, Duration) representing your favorite tracks from Spotify using an SQL INSERT statement.
+
+create database playlist_database;
+use playlist_database;
+create table playlist (somy_it int identity primary key, SongName varchar(30) ,Artist varchar(30),Duration varchar(10));
+insert into playlist values ('Kesariya', 'Arijit Singh', '4:28'),('Channa Mereya', 'Arijit Singh', '4:49'),('Apna Bana Le', 'Arijit Singh', '4:21');
+select * from playlist;
+
+SQL TASK 3
+
+3. Update the phone number of a user with username 'cricketfan' in the Users table to a new number using an SQL UPDATE query, as if the user updated their contact info in an IPL ticket booking app.
+
+create database ipl_app;
+use ipl_app;
+create table  IPL_apps_user (user_id int identity primary key, user_name varchar(30),user_phone_number varchar(20));
+insert into IPL_apps_user values ('cricketfan', '9876543210'),('footballfan', '9876501234'),('sportslover', '9876512345');
+select * from IPL_apps_user;
+update IPL_apps_user set user_phone_number = '9123456780' where user_name='cricketfan' 
+select * from IPL_apps_user;
+
+
+SQL TASK 4
+
+4. Delete all records from the Cart table where the item quantity is 0, simulating how Flipkart removes out-of-stock items from a user's cart.<br><br><em><strong>Hint:</strong> Use the DELETE statement with a WHERE clause to target only items with quantity 0.</em>
+
+create database flipkart;
+use flipkart;
+create table cart (item_id int identity primary key,item_name varchar(30),item_quantity varchar(30));
+insert into cart values ('Laptop', '1'),('Mobile', '0'),('Headphones', '2'),('Keyboard', '0'),('Mouse', '3');
+delete from cart where item_quantity='0';
+select * from cart;
+
+SQL TASK 5
+
+Write an SQL query to count the number of orders placed in the Orders table for each payment method (like UPI, Card, Wallet), grouping the results by payment method as seen in Paytm's payment summary.
+
+create database order_payment;
+use order_payment;
+create table payment(id int identity primary key,customer_name varchar(30),payment_method varchar(30));
+insert into payment values ('Rahul', 'UPI'),('Amit', 'Card'),('Bhavesh', 'Wallet'),
+('Karan', 'UPI'),('Jay', 'Card'),('Raj', 'UPI'),('Vijay', 'Wallet');
+select payment_method,count(*) as totalorder from  payment group by payment_method;
