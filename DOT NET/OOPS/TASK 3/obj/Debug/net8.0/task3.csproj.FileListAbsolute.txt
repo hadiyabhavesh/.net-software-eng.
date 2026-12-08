@@ -1,0 +1,14 @@
+C:\Users\HELLO\source\repos\task1\task3\bin\Debug\net8.0\task3.exe
+C:\Users\HELLO\source\repos\task1\task3\bin\Debug\net8.0\task3.deps.json
+C:\Users\HELLO\source\repos\task1\task3\bin\Debug\net8.0\task3.runtimeconfig.json
+C:\Users\HELLO\source\repos\task1\task3\bin\Debug\net8.0\task3.dll
+C:\Users\HELLO\source\repos\task1\task3\bin\Debug\net8.0\task3.pdb
+C:\Users\HELLO\source\repos\task1\task3\obj\Debug\net8.0\task3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HELLO\source\repos\task1\task3\obj\Debug\net8.0\task3.AssemblyInfoInputs.cache
+C:\Users\HELLO\source\repos\task1\task3\obj\Debug\net8.0\task3.AssemblyInfo.cs
+C:\Users\HELLO\source\repos\task1\task3\obj\Debug\net8.0\task3.csproj.CoreCompileInputs.cache
+C:\Users\HELLO\source\repos\task1\task3\obj\Debug\net8.0\task3.dll
+C:\Users\HELLO\source\repos\task1\task3\obj\Debug\net8.0\refint\task3.dll
+C:\Users\HELLO\source\repos\task1\task3\obj\Debug\net8.0\task3.pdb
+C:\Users\HELLO\source\repos\task1\task3\obj\Debug\net8.0\task3.genruntimeconfig.cache
+C:\Users\HELLO\source\repos\task1\task3\obj\Debug\net8.0\ref\task3.dll

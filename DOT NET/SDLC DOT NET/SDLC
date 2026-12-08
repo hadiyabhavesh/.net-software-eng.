@@ -1,0 +1,104 @@
+question....
+1.
+Pick any app you use daily (like Instagram, Zomato, or Paytm) and write down the 6 main phases of the SDLC as they might have happened for that app, giving a one-line example for each phase.
+2.
+Create a comparison table showing at least 3 differences between the Waterfall and Agile SDLC models, using real-life examples from apps like Flipkart or BookMyShow where possible.
+3.
+Imagine you are part of a team building a new feature for a food delivery app (like Swiggy) — list what activities your team would perform in each SDLC phase to launch a 'Live Order Tracking' feature.
+4.
+Interview-style: Explain which SDLC model (Waterfall, Agile, Spiral, etc.) would be best for a startup building a new social media app and justify your answer in 3-4 sentences.<br><br><em><strong>Hint:</strong> Think about changing requirements, speed, and user feedback.</em>
+
+answer....
+# **SDLC Assignment – Software Development Life Cycle**
+
+## **1. Six Main Phases of SDLC (Example: Instagram)**
+
+SDLC stands for **Software Development Life Cycle**. It is a step-by-step process used to develop software or applications.
+
+| Phase                       | Explanation                                               | Instagram Example                                                                     |
+| --------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| 1. Planning                 | Decide what type of application to develop and its goals. | Plan to create an app where users can share photos and videos.                        |
+| 2. Requirement Analysis     | Collect and understand user requirements.                 | Users need login, messaging, stories, reels, and photo sharing.                       |
+| 3. Design                   | Create the application layout and database design.        | Design Instagram's home page, profile page, and chat screen.                          |
+| 4. Development              | Developers write the code to build the application.       | Developers use programming languages to develop login, reels, and messaging features. |
+| 5. Testing                  | Check the application and find and fix errors.            | Test login, uploading photos, sending messages, and watching reels.                   |
+| 6. Deployment & Maintenance | Launch the application and provide regular updates.       | Release Instagram on the Play Store and fix bugs through updates.                     |
+
+## **2. Difference Between Waterfall and Agile Models**
+
+| Waterfall Model                                       | Agile Model                                 |
+| ----------------------------------------------------- | ------------------------------------------- |
+| 1. It follows a step-by-step process.                 | It follows an iterative process.            |
+| 2. Requirements are fixed at the beginning.           | Requirements can change during development. |
+| 3. Testing is mainly done after development.          | Testing is done continuously.               |
+| 4. Customer feedback comes mainly at specific stages. | Customer feedback is collected regularly.   |
+| 5. Changes are difficult and costly.                  | Changes are easier to implement.            |
+
+**Real-life examples:**
+
+- **Waterfall:** A simple ticket booking system with fixed requirements can be developed using Waterfall.
+- **Agile:** Flipkart regularly adds new features, improves its shopping experience, and updates its app based on customer feedback.
+
+## **3. SDLC Phases for Live Order Tracking Feature (Swiggy)**
+
+Imagine our team is developing a new feature called **Live Order Tracking** for a food delivery application like Swiggy.
+
+[How Small Medium Size Businesses Manage their Customers Properly](https://images.openai.com/static-rsc-4/A5YMTBJdiA7KwJ3HZYaI1X-WcKGEw_NfQYGofzTGQG1xcd4OjiC9Xgh5CE6GnFDQ-xeRvWxeWycLxpExqHJHRGFDouP4mBjd4pVlTHtnthmWZYGyl5M5SElIctWbhJUujOI-lwPfoiSkSkMyxcS0EkLyadL8vptMRnoiFnwYm6k?purpose=inline)
+
+**1. Planning**
+
+- Decide to develop a Live Order Tracking feature.
+- Set the project budget and timeline.
+- Assign tasks to team members.
+
+[Curso de analista de sistemas Rápido y Gratis | Para Trabajar](https://images.openai.com/static-rsc-4/nlc5DCd1e7WwUiTzoaRcYRjC0D1xKZcQev0gym-eaUjNtr7kRg9kcc2st6VePrL9I4AxKcjIJX8v1ItYpYk2mlty4hVhB-6Fl7AuslI0PPwMPfTnwDEcKhGjxCMsHustyf1EKHrwygXQcwxyk6tqskpe1GOKJATDn0_1xiyJt7I?purpose=inline)
+
+**2. Requirement Analysis**
+
+- Collect requirements from customers and delivery partners.
+- Track the delivery partner's live location.
+- Show estimated delivery time and order status.
+
+[No-code Workflow Platform | FPT Software](https://images.openai.com/static-rsc-4/NELu1qvSuVq0YJcLVXotIi70TiGWMWQPT5apRQ3ygWOnczB-PDSU0AKIj42ry33n2bJ-qBdzYyHQCqLxlT930D9vfeFRb4ADO3UzqfCyc0hj8V__XWRerZz3ahVO2amRdZTPf7GL_i3n6eCdgBy4AYogfdypksQUITdUXqBOTGM?purpose=inline)
+
+**3. Design**
+
+- Design the live tracking screen.
+- Create a map showing the delivery partner's location.
+- Design order status updates.
+
+[AnadaTech — Smart Fintech Infrastructure](https://images.openai.com/static-rsc-4/6YX71vgAkeY7mB39XDPjOn28Ci6SRsrYD-6qIMoSR5Fcl6BjlvdDGedCTztg43AnR6jEw56qSQmxNG16GL_49xnxK9xOy-4tMYZgZ4cm989UUMHsbV-ulPVv1l89UlNiBy2OvgYC7MnxyB6S9O0sG8tuqRRXpslhLBLkXGlpYAQ?purpose=inline)
+
+**4. Development**
+
+- Developers write the code.
+- Integrate GPS and Google Maps.
+- Connect the tracking system with the application database.
+
+[IT Keys - Unlocking Digital Potential](https://images.openai.com/static-rsc-4/wcpDP-L0ImIO2BWUDj0jjenzL6GTxH6T-Mg5Z7d31uwIdrnLSKiwfV_ghyni_KCskC4WoYvT2rWRV5Dg51UYQcXdkm-jkKLQ834HrWHOxGVCiNmRyLg2MwOs8_HhXyNP4gvCJ1gR7Fp-2dWr2ljA3f9yD0ZDBFaN29efTXnUV-4?purpose=inline)
+
+**5. Testing**
+
+- Test live location updates.
+- Check estimated delivery time.
+- Fix bugs and errors in tracking.
+
+[BiteBliss - App Store Screenshot by Vektora Web for Vektora on Dribbble](https://images.openai.com/static-rsc-4/MLMgiMVB0GbGjmONedek6ioJ3avPxF_OgcSriFpcvgvrrAbCruVL1q5n96ZnsrMWdne3axTzMh0QWwp2HNz0UGlQjEgXs7n8_FP9PWneAs1RTnXohLmSfS441_6pV2FVBuGKmMd-Pz3IUS7UWtE4T05JZUQjLHCjzQtMHNeZPoI?purpose=inline)
+
+**6. Deployment & Maintenance**
+
+- Launch the Live Order Tracking feature.
+- Make it available to customers.
+- Fix errors and provide regular updates.
+
+## **4. Interview-Style Question**
+
+**Question: Which SDLC model is best for a startup building a new social media app?**
+
+**Answer:**
+
+I think the **Agile Model** is the best choice for a startup developing a new social media application. Agile allows developers to work in small stages and release new features quickly. Requirements can change according to customer feedback, and the team can easily improve the application. It saves time and helps the startup build a better application based on user needs.
+
+Assignment Completed
+
+**Conclusion:** SDLC helps developers build quality software through proper planning, designing, development, testing, deployment, and maintenance.

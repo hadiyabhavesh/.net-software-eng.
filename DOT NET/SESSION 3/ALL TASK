@@ -67,7 +67,7 @@ If Zomato were developed using .NET Framework, its features could be divided int
 - Uses file and data handling libraries.
 - Provides reusable functions for application operations.
 
-**C. CLR (Program Execution)**
+**C manages memory (Program Execution)**
 
 - Executes the C# code.
 - Manages memory.
@@ -85,14 +85,9 @@ If Zomato were developed using .NET Framework, its features could be divided int
 
 1. **Application Layer**
 
-   User enters login details.
-2. **BCL**
-
-   Provides supporting classes for processing and communication.
-3. **CLR**
 
    Executes the application code and manages its resources.
-4. **Database**
+2. **Database**
 
    Checks and retrieves the user's account information.
 
